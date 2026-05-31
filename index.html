@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SkillTimes - Consultancy Services</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+body{
+    line-height:1.6;
+}
+header{
+    background:#0d6efd;
+    color:white;
+    padding:20px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+.hero{
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url('https://images.unsplash.com/photo-1552664730-d307ca884978');
+    background-size:cover;
+    background-position:center;
+    height:80vh;
+    color:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+.hero h1{
+    font-size:50px;
+}
+.hero p{
+    margin:20px 0;
+    font-size:20px;
+}
+.btn{
+    background:#0d6efd;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:5px;
+}
+section{
+    padding:60px 10%;
+}
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+.card{
+    background:#f4f4f4;
+    padding:25px;
+    border-radius:10px;
+    text-align:center;
+}
+.about{
+    background:#eef4ff;
+}
+.contact{
+    text-align:center;
+}
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">SkillTimes</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Welcome to SkillTimes</h1>
+    <p>Your Trusted Consultancy Partner</p>
+    <a href="#contact" class="btn">Get Consultation</a>
+</section>
+
+<section id="services">
+    <h2 style="text-align:center;margin-bottom:30px;">Our Services</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Career Guidance</h3>
+            <p>Professional career counseling and planning.</p>
+        </div>
+        <div class="card">
+            <h3>Business Consultancy</h3>
+            <p>Expert advice for business growth and success.</p>
+        </div>
+        <div class="card">
+            <h3>Skill Development</h3>
+            <p>Training programs to improve professional skills.</p>
+        </div>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>About SkillTimes</h2>
+    <p>
+        SkillTimes is dedicated to helping students, professionals,
+        and businesses achieve their goals through expert consultancy
+        and skill development solutions.
+    </p>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@skilltimes.com</p>
+    <p>Phone: +91 9876543210</p>
+</section>
+
+<footer>
+    <p>© 2026 SkillTimes. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
